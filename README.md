@@ -1,6 +1,6 @@
 # MetricRoadVQA
 
-Code for constructing MetricRoadVQA from Rope3D annotations and training Geometry-Aware Resampling (GAR) models. This directory contains code and question templates only. Raw Rope3D data, generated QA annotations/images, model weights, experiment outputs, and private working notes are not bundled.
+Code for constructing MetricRoadVQA from Rope3D annotations and training Geometry-Aware Resampling (GAR) models.
 
 ## Layout
 
